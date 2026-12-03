@@ -40,7 +40,7 @@ Three major AI companies made significant model announcements this month.
 Why it matters: AI competition is increasingly about more than generating text. Companies are competing in reasoning, coding, research, autonomous agents and complex business tasks.
 
 
-## 3. . NVIDIA Faces a Major Leadership Shake-Up [^3]
+## 3. NVIDIA Faces a Major Leadership Shake-Up [^3]
  
 ![NVIDIA Experiences Major Leadership Changes in November](Picture3.png)
 
